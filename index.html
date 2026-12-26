@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Flax</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><b class="logo">Flax</b><span id="balance"></span></header>
+<main id="view"></main>
+<nav id="tabs" hidden>
+  <button data-tab="search"><i>🔍</i>Поиск</button>
+  <button data-tab="deals"><i>🤝</i>Сделки</button>
+  <button data-tab="add" class="plus" aria-label="Добавить товар">+</button>
+  <button data-tab="chats"><i>💬</i>Чаты</button>
+  <button data-tab="profile"><i>👤</i>Профиль</button>
+</nav>
+<div id="toast" role="status"></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
